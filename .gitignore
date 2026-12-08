@@ -1,0 +1,10 @@
+# Uploaded images (keep the folder itself)
+uploads/*
+!uploads/.gitkeep
+!uploads/.htaccess
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
